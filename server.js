@@ -3,7 +3,8 @@
 import { DurableObject } from 'cloudflare:workers';
 
 // المواقع المسموحلها تستخدم السيرفر. لو الموقع بقى ليه دومين تاني، زوّده هنا.
-const SITES = [/^https:\/\/jimz-(admin|games)\.youssifmedhat113\.workers\.dev$/, /^https:\/\/youssifmedhat113\.github\.io$/];
+// appassets.androidplatform.net هو عنوان اللعبة جوه تطبيق الأندرويد (عنوان عام لكل تطبيقات الأندرويد اللي بنفس الطريقة).
+const SITES = [/^https:\/\/jimz-(admin|games)\.youssifmedhat113\.workers\.dev$/, /^https:\/\/youssifmedhat113\.github\.io$/, /^https:\/\/appassets\.androidplatform\.net$/];
 const ROOM = 12;          // أقصى عدد أجهزة في الماتش الواحد
 const SIZE = 48 * 1024;   // أكبر رسالة
 const RATE = 25;          // رسايل في الثانية لكل جهاز
